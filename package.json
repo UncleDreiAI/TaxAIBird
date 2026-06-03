@@ -1,0 +1,8 @@
+{
+  "name": "flappy-bird-clone",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/start.js",
+    "test": "node --test --test-isolation=none"
+  }
+}

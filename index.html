@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TaxAIBird</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-panel" aria-label="TaxAIBird">
+        <div class="stage-shell">
+          <canvas
+            id="game"
+            width="400"
+            height="640"
+            aria-label="TaxAIBird game area"
+            aria-describedby="status-text"
+          ></canvas>
+
+          <div class="high-score-hud" aria-live="polite" aria-atomic="true">
+            <span class="high-score-label">High Score</span>
+            <strong class="high-score-value" id="high-score">0</strong>
+          </div>
+
+          <div class="overlay" id="overlay">
+            <div class="overlay-card">
+              <p class="overlay-kicker" id="overlay-kicker">Patriotic Filing Flight</p>
+              <img
+                class="overlay-logo"
+                id="overlay-logo"
+                src="assets/taxaibird-intro-logo.png"
+                alt="TaxAIBird patriotic logo"
+              >
+              <p class="eyebrow" id="status-text">Ready</p>
+              <h2 id="overlay-title">Launch TaxAIBird</h2>
+              <p id="overlay-message">The first flap starts the run. Dodge the forms and keep your patriotic bird airborne.</p>
+              <p class="overlay-note" id="overlay-note">Press Space, Arrow Up, or tap anywhere to begin.</p>
+              <button id="overlay-action" type="button">Launch</button>
+            </div>
+          </div>
+
+          <p class="milestone-pop" id="milestone-pop" aria-live="polite" aria-atomic="true" aria-hidden="true"></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="src/game-state.js"></script>
+    <script src="src/main.js"></script>
+  </body>
+</html>
